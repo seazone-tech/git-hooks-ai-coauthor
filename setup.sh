@@ -23,7 +23,7 @@ case "$COMMIT_SOURCE" in
   merge|squash) exit 0 ;;
 esac
 
-if grep -qiE '^Co-Authored-By:.*noreply@(anthropic|moonshot|z)\.ai' "$COMMIT_MSG_FILE"; then
+if grep -qiE '^Co-Authored-By:.*(noreply@anthropic\.com|noreply@moonshot\.ai|noreply@z\.ai)' "$COMMIT_MSG_FILE"; then
   exit 0
 fi
 
