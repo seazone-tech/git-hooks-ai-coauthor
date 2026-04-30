@@ -25,7 +25,7 @@ The hook:
 Run once per machine:
 
 ```bash
-curl -sSL https://raw.githubusercontent.com/seazone-tech/git-hooks-ai-coauthor/v1.0.0/setup.sh | bash
+curl -sSL https://raw.githubusercontent.com/seazone-tech/git-hooks-ai-coauthor/v1.0.1/setup.sh | bash
 ```
 
 What this does:
